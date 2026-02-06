@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #f1f5f9;
+  font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.glass-light {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply px-6 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl font-semibold text-white hover:shadow-glow-lg transform hover:-translate-y-1 transition-all duration-300 cursor-pointer;
+}
+
+.btn-primary:active {
+  @apply -translate-y-0;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-transparent border border-indigo-500 rounded-xl font-semibold text-indigo-400 hover:bg-indigo-500/10 transition-all duration-300 cursor-pointer;
+}
+
+.btn-outline {
+  @apply px-6 py-3 bg-transparent border border-slate-600 rounded-xl font-semibold text-slate-300 hover:border-white hover:text-white transition-all duration-300;
+}
+
+/* Input Styles */
+input, textarea, select {
+  @apply bg-slate-800/50 text-white placeholder-slate-500 border border-slate-700 rounded-lg px-4 py-2.5 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 transition-all duration-300;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #6366f1 50%, #8b5cf6 100%);
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.5s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Cards */
+.card {
+  @apply glass rounded-2xl p-6 border border-slate-700 hover:border-indigo-500/50 transition-all duration-300;
+}
+
+.card-hover {
+  @apply transform hover:-translate-y-2 hover:shadow-glow;
+}
+
+/* Utilities */
+.text-gradient {
+  @apply bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent;
+}
+
+.section-title {
+  @apply text-4xl md:text-5xl font-bold text-white mb-4;
+}
+
+.section-subtitle {
+  @apply text-lg text-slate-400 mb-12;
+}
