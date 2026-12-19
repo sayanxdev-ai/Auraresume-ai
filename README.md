@@ -4,7 +4,7 @@ AuraResume AI is a modern resume analysis platform designed to help users improv
 
 **GitHub Repository:** https://github.com/sayanxdev-ai/Resumer_Analyser
 
-**Live Website:** https://sayanxdev-ai.github.io/Resumer_Analyser/
+**Live Website:** https://resumer-analyser.vercel.app
 
 ## About the Project
 
